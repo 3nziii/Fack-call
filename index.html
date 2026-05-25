@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<title>VOIDNUMBERS — Premium Demo</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Tajawal',sans-serif}
+body{background:#050505;color:white;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(circle at top left,#00ffd51a,transparent 20%),radial-gradient(circle at bottom right,#7a33ff22,transparent 20%),radial-gradient(circle at center,#ffffff05,transparent 40%);z-index:-2}
+.grid-overlay{position:fixed;inset:0;background-image:linear-gradient(rgba(255,255,255,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.03) 1px,transparent 1px);background-size:50px 50px;z-index:-1;mask-image:radial-gradient(circle at center,black 40%,transparent 100%)}
+header{width:100%;padding:22px 60px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100;backdrop-filter:blur(20px);background:#090909c0;border-bottom:1px solid rgba(255,255,255,0.05)}
+.logo-wrap{display:flex;align-items:center;gap:15px}
+.logo-mark{position:relative;width:60px;height:60px;border-radius:22px;background:linear-gradient(135deg,#00ffd5,#7a33ff);display:flex;align-items:center;justify-content:center;box-shadow:0 0 50px #00ffd540;overflow:hidden}
+.logo-mark::before{content:"";position:absolute;width:140%;height:140%;background:linear-gradient(transparent,rgba(255,255,255,.35),transparent);transform:rotate(45deg);animation:shine 4s linear infinite}
+@keyframes shine{0%{left:-140%}100%{left:140%}}
+.logo-mark i{font-size:26px;position:relative;z-index:2}
+.logo-text{font-size:30px;font-weight:900;letter-spacing:2px}
+.logo-text span{background:linear-gradient(90deg,#00ffd5,#7a33ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.header-right{display:flex;align-items:center;gap:15px}
+.demo-badge{padding:12px 18px;border-radius:16px;background:#101010;border:1px solid rgba(255,255,255,0.08);color:#00ffd5;font-weight:700;font-size:12px}
+.nav-links{display:flex;gap:14px;align-items:center}
+.nav-btn{background:#111;border:1px solid rgba(255,255,255,.06);color:white;padding:12px 18px;border-radius:14px;cursor:pointer;transition:.3s;font-size:13px}
+.nav-btn:hover{border-color:#00ffd566;transform:translateY(-2px)}
+.lang-switch{background:linear-gradient(135deg,#00ffd5,#7a33ff);border:none;padding:12px 18px;border-radius:14px;font-weight:800;color:white;cursor:pointer;font-size:13px}
+.hero{width:calc(100% - 120px);margin:0 auto;padding:50px 0 30px;position:relative}
+.hero-glow{position:absolute;width:600px;height:600px;background:radial-gradient(circle,#00ffd520,transparent 70%);filter:blur(40px);top:-150px;right:-100px;pointer-events:none}
+.hero-top{display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}
+.hero-left h1{font-size:65px;line-height:1;font-weight:900;margin-bottom:25px}
+.hero-left h1 span{background:linear-gradient(90deg,#00ffd5,#7a
